@@ -10,6 +10,11 @@
 <img width="592" height="618" alt="image" src="https://github.com/user-attachments/assets/10e1ce56-7a89-4ea9-b0f8-b2e911a2e35b" />
 <img width="1858" height="929" alt="image" src="https://github.com/user-attachments/assets/6f9ac226-ade2-452e-9ca4-c442d689f3b5" />
 
+# Analyse Statique + Dynamique de DIVA (le cœur du lab)
+<img width="1866" height="934" alt="image" src="https://github.com/user-attachments/assets/25f2b837-20f9-4841-b3b2-433e1d6fa92a" />
+<img width="1823" height="423" alt="image" src="https://github.com/user-attachments/assets/67176d8b-3a5d-404f-bf88-222e3eaed66b" />
+
+
 
 
 
